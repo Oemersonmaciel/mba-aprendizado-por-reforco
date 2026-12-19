@@ -21,6 +21,9 @@ O ambiente customizado (`DatacorpAdsEnv` em `gymnasium`) foi calibrado com dados
 ## Estrutura do Repositório
 
 - `PROJETO - APRENDIZADO POR REFORÇO.ipynb` — Notebook principal completo e executado (enquadramento de negócio, EDA, `DatacorpAdsEnv`, baselines, Q-Learning, SARSA, gráficos comparativos e recomendações práticas).
+- `app.py` — Dashboard executivo em **Streamlit + Plotly** para apresentação da proposta à diretoria da Datacorp S/A (com Simulador de Cenários e alternância Dark/Light Mode).
+- `src/rl_engine.py` — Motor reutilizável com o ambiente `DatacorpAdsEnv`, baselines heurísticos, Q-Learning e SARSA.
+- `.streamlit/config.toml` — Configuração padrão de tema do dashboard.
 - `Space Invaders - Estratégias simples.ipynb` — Notebook de referência fornecido pelo professor.
 - `data/datacorp_google_ads_diario.csv` — Dataset anonimizado diário (grupo de anúncios × dispositivo).
 - `data/datacorp_google_ads_horario.csv` — Dataset anonimizado horário (dia × hora).
@@ -32,4 +35,7 @@ O ambiente customizado (`DatacorpAdsEnv` em `gymnasium`) foi calibrado com dados
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+
+# Executar o dashboard executivo
+streamlit run app.py
 ```

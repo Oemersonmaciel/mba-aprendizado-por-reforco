@@ -13,3 +13,7 @@ scikit-learn
 # Jupyter / Notebook
 ipykernel
 jupyter
+
+# Dashboard Executivo
+streamlit
+plotly
