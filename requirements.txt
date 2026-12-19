@@ -1,0 +1,15 @@
+# Aprendizado por Reforço / Ambientes
+gymnasium[atari]
+ale-py
+pygame
+
+# Ciência de Dados e Visualização
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+# Jupyter / Notebook
+ipykernel
+jupyter
